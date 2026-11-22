@@ -1,0 +1,258 @@
+unit_id,matthew_range,label,mark_range,luke_range,comparison_type,note,source_url,mark_text_urls,luke_text_urls
+MT-01-01,1:1,Opening ancestry formula,,,opening,"Mark 1:1 and Luke 1:1–4 also introduce works, with different language and purpose. Compare Genesis 2:4 and 5:1 in Greek.",https://ebible.org/grcsbl/MAT01.htm,,
+MT-01-02,1:2-16,Ancestral list through Joseph,,3:23-38,analogue,"Both give genealogies. The sequences, order, and immediate ancestors differ. Compare 1 Chronicles 1–3 and Ruth 4:18–22 for the earlier generations.",https://ebible.org/grcsbl/MAT01.htm,,https://ebible.org/grcsbl/LUK03.htm
+MT-01-17,1:17,Three groups of fourteen,,,frame,Matthew states his organizing principle.,https://ebible.org/grcsbl/MAT01.htm,,
+MT-01-18,1:18-25,Joseph’s dream and naming of Yeshua,,1:26-38;2:1-7,analogue,"Luke announces the birth to Mary. Matthew presents Joseph’s dream, an Isaiah quotation, and the naming.",https://ebible.org/grcsbl/MAT01.htm,,https://ebible.org/grcsbl/LUK01.htm;https://ebible.org/grcsbl/LUK02.htm
+MT-02-01,2:1-12,Visitors following the star,,,distinctive,"Luke 2:8–20 has shepherds. There is no star, Herod interview, or magi in that account.",https://ebible.org/grcsbl/MAT02.htm,,
+MT-02-13,2:13-15,Joseph takes the child to Egypt,,,distinctive,The narrative closes with Hosea 11:1.,https://ebible.org/grcsbl/MAT02.htm,,
+MT-02-16,2:16-18,Herod kills children at Bethlehem,,,distinctive,The narrator cites Jeremiah 31:15.,https://ebible.org/grcsbl/MAT02.htm,,
+MT-02-19,2:19-23,Return and settlement at Nazareth,,2:39-40,analogue,Shared destination. Luke reaches Nazareth from Jerusalem without the Egypt episode.,https://ebible.org/grcsbl/MAT02.htm,,https://ebible.org/grcsbl/LUK02.htm
+MT-03-01,3:1-6,John in the wilderness,1:2-6,3:1-6,unit,"All cite Isaiah. Clothing, food and the audience differ across accounts.",https://ebible.org/grcsbl/MAT03.htm,https://ebible.org/grcsbl/MRK01.htm,https://ebible.org/grcsbl/LUK03.htm
+MT-03-07,3:7-10,John warns of judgment,,3:7-9,unit,Compare the people addressed and the close Greek wording.,https://ebible.org/grcsbl/MAT03.htm,,https://ebible.org/grcsbl/LUK03.htm
+MT-03-11,3:11,The one who follows John,1:7-8,3:15-16,unit,Matthew and Luke add fire to the contrast between baptisms.,https://ebible.org/grcsbl/MAT03.htm,https://ebible.org/grcsbl/MRK01.htm,https://ebible.org/grcsbl/LUK03.htm
+MT-03-12,3:12,Threshing floor and chaff,,3:17,unit,,https://ebible.org/grcsbl/MAT03.htm,,https://ebible.org/grcsbl/LUK03.htm
+MT-03-13,3:13,Arrival for baptism,1:9,3:21,unit,,https://ebible.org/grcsbl/MAT03.htm,https://ebible.org/grcsbl/MRK01.htm,https://ebible.org/grcsbl/LUK03.htm
+MT-03-14,3:14-15,John objects to baptizing Yeshua,,,distinctive,Dialogue embedded in the shared baptism scene.,https://ebible.org/grcsbl/MAT03.htm,,
+MT-03-16,3:16-17,Spirit and voice at the baptism,1:10-11,3:21-22,unit,Compare who is addressed by the heavenly voice.,https://ebible.org/grcsbl/MAT03.htm,https://ebible.org/grcsbl/MRK01.htm,https://ebible.org/grcsbl/LUK03.htm
+MT-04-01,4:1-2,Fasting and testing in the wilderness,1:12-13,4:1-2,unit,Mark gives a brief wilderness scene. Luke and Matthew mention hunger.,https://ebible.org/grcsbl/MAT04.htm,https://ebible.org/grcsbl/MRK01.htm,https://ebible.org/grcsbl/LUK04.htm
+MT-04-03,4:3-10,Three tests and scriptural answers,,4:3-12,unit,"Luke reverses the last two tests. The Markan scene contains no dialogue. Compare Deuteronomy 8:3, 6:16, 6:13 and Psalm 91:11–12.",https://ebible.org/grcsbl/MAT04.htm,,https://ebible.org/grcsbl/LUK04.htm
+MT-04-11,4:11,Departure of the devil and angels,1:13,4:13,mixed,Luke has the departure. Mark mentions ministering angels.,https://ebible.org/grcsbl/MAT04.htm,https://ebible.org/grcsbl/MRK01.htm,https://ebible.org/grcsbl/LUK04.htm
+MT-04-12,4:12,Return to Galilee,1:14,4:14,unit,,https://ebible.org/grcsbl/MAT04.htm,https://ebible.org/grcsbl/MRK01.htm,https://ebible.org/grcsbl/LUK04.htm
+MT-04-13,4:13-16,Capernaum and the Isaiah citation,,,frame,Matthew locates the settlement through Isaiah. The shared Galilean ministry resumes at 4:17.,https://ebible.org/grcsbl/MAT04.htm,,
+MT-04-17,4:17,Opening proclamation,1:14-15,,unit,Compare Matthew’s own wording for John at 3:2.,https://ebible.org/grcsbl/MAT04.htm,https://ebible.org/grcsbl/MRK01.htm,
+MT-04-18,4:18-22,Two pairs of fishermen,1:16-20,5:1-11,mixed,Close sequence in Mark. Luke’s call includes a catch of fish and a different sequence.,https://ebible.org/grcsbl/MAT04.htm,https://ebible.org/grcsbl/MRK01.htm,https://ebible.org/grcsbl/LUK05.htm
+MT-04-23,4:23-25,"Travel, healing, and crowds",1:39;3:7-10,4:44;6:17-19,mixed,A summary that anticipates 9:35. Lists of places and the order of the material differ.,https://ebible.org/grcsbl/MAT04.htm,https://ebible.org/grcsbl/MRK01.htm;https://ebible.org/grcsbl/MRK03.htm,https://ebible.org/grcsbl/LUK04.htm;https://ebible.org/grcsbl/LUK06.htm
+MT-05-01,5:1-2,Yeshua seats himself to teach,,6:17;6:20,analogue,Matched sermon setting. Luke places the group on level ground.,https://ebible.org/grcsbl/MAT05.htm,,https://ebible.org/grcsbl/LUK06.htm
+MT-05-03,5:3-12,Blessings,,6:20-23,mixed,"The closest Lukan sayings concern the poor (v. 3), mourners (4), hungry (6) and persecuted (11–12). Other beatitudes have no close Lukan counterpart in this unit. Compare Psalm 37:11 for v. 5.",https://ebible.org/grcsbl/MAT05.htm,,https://ebible.org/grcsbl/LUK06.htm
+MT-05-13,5:13,Salt losing its taste,9:50,14:34-35,unit,,https://ebible.org/grcsbl/MAT05.htm,https://ebible.org/grcsbl/MRK09.htm,https://ebible.org/grcsbl/LUK14.htm
+MT-05-14,5:14-16,A city and a lamp,4:21,8:16;11:33,mixed,The closest shared image is the lamp at v. 15. The city and the concluding appeal have distinctive wording.,https://ebible.org/grcsbl/MAT05.htm,https://ebible.org/grcsbl/MRK04.htm,https://ebible.org/grcsbl/LUK08.htm;https://ebible.org/grcsbl/LUK11.htm
+MT-05-17,5:17-20,Enduring law and greater righteousness,,16:17,mixed,Luke most closely matches Matthew 5:18.,https://ebible.org/grcsbl/MAT05.htm,,https://ebible.org/grcsbl/LUK16.htm
+MT-05-21,5:21-24,Anger and reconciliation at the altar,,,distinctive,The commandment in v. 21 is separately traceable to Exodus 20:13 / Deuteronomy 5:17.,https://ebible.org/grcsbl/MAT05.htm,,
+MT-05-25,5:25-26,Settle with the accuser,,12:57-59,unit,,https://ebible.org/grcsbl/MAT05.htm,,https://ebible.org/grcsbl/LUK12.htm
+MT-05-27,5:27-28,Adultery and desire,,,distinctive,Compare Exodus 20:14 / Deuteronomy 5:18.,https://ebible.org/grcsbl/MAT05.htm,,
+MT-05-29,5:29-30,Eye and hand as occasions for sin,9:43-48,,unit,Matthew uses related material again at 18:8–9.,https://ebible.org/grcsbl/MAT05.htm,https://ebible.org/grcsbl/MRK09.htm,
+MT-05-31,5:31-32,Divorce and remarriage,10:11-12,16:18,unit,Compare Matthew 19:3–9 and the exception clause.,https://ebible.org/grcsbl/MAT05.htm,https://ebible.org/grcsbl/MRK10.htm,https://ebible.org/grcsbl/LUK16.htm
+MT-05-33,5:33-37,Swearing oaths,,,distinctive,Compare James 5:12 as an early Christian saying parallel outside the Synoptics.,https://ebible.org/grcsbl/MAT05.htm,,
+MT-05-38,5:38-42,Responses to injury and demands,,6:29-30,mixed,The cloak and other cheek have close counterparts. The opening citation and the impressed mile are distinctive.,https://ebible.org/grcsbl/MAT05.htm,,https://ebible.org/grcsbl/LUK06.htm
+MT-05-43,5:43-48,Love of enemies,,6:27-28;6:32-36,mixed,Compare the different injunctions that conclude the material.,https://ebible.org/grcsbl/MAT05.htm,,https://ebible.org/grcsbl/LUK06.htm
+MT-06-01,6:1-4,Giving alms in secret,,,distinctive,,https://ebible.org/grcsbl/MAT06.htm,,
+MT-06-05,6:5-8,Prayer in secret and many words,,,distinctive,,https://ebible.org/grcsbl/MAT06.htm,,
+MT-06-09,6:9-13,Model prayer,,11:1-4,unit,Luke’s critical text has fewer petitions. Compare Didache 8.2 and consult an apparatus for the doxology at Matthew 6:13.,https://ebible.org/grcsbl/MAT06.htm,,https://ebible.org/grcsbl/LUK11.htm
+MT-06-14,6:14-15,Forgiving others,11:25,,unit,Mark places forgiveness with teaching on prayer after the fig tree.,https://ebible.org/grcsbl/MAT06.htm,https://ebible.org/grcsbl/MRK11.htm,
+MT-06-16,6:16-18,Fasting in secret,,,distinctive,,https://ebible.org/grcsbl/MAT06.htm,,
+MT-06-19,6:19-21,Where treasure is kept,,12:33-34,unit,,https://ebible.org/grcsbl/MAT06.htm,,https://ebible.org/grcsbl/LUK12.htm
+MT-06-22,6:22-23,The eye as lamp,,11:34-36,unit,,https://ebible.org/grcsbl/MAT06.htm,,https://ebible.org/grcsbl/LUK11.htm
+MT-06-24,6:24,Serving two masters,,16:13,unit,,https://ebible.org/grcsbl/MAT06.htm,,https://ebible.org/grcsbl/LUK16.htm
+MT-06-25,6:25-33,"Food, clothing and the kingdom",,12:22-31,unit,Compare the birds and flowers and the order of the arguments.,https://ebible.org/grcsbl/MAT06.htm,,https://ebible.org/grcsbl/LUK12.htm
+MT-06-34,6:34,Tomorrow’s troubles,,,distinctive,,https://ebible.org/grcsbl/MAT06.htm,,
+MT-07-01,7:1-5,"Judgment, measure, and the beam",4:24,6:37-42,mixed,Mark parallels the measure in v. 2. Luke also gives the beam and speck.,https://ebible.org/grcsbl/MAT07.htm,https://ebible.org/grcsbl/MRK04.htm,https://ebible.org/grcsbl/LUK06.htm
+MT-07-06,7:6,Dogs and pearls,,,distinctive,,https://ebible.org/grcsbl/MAT07.htm,,
+MT-07-07,7:7-11,"Ask, seek, knock",,11:9-13,unit,The two versions name the Father’s gift differently.,https://ebible.org/grcsbl/MAT07.htm,,https://ebible.org/grcsbl/LUK11.htm
+MT-07-12,7:12,Reciprocity,,6:31,unit,Matthew appends the law and the prophets.,https://ebible.org/grcsbl/MAT07.htm,,https://ebible.org/grcsbl/LUK06.htm
+MT-07-13,7:13-14,Two ways and narrow entry,,13:23-24,analogue,The narrow entrance is common. The two ways receive different treatment.,https://ebible.org/grcsbl/MAT07.htm,,https://ebible.org/grcsbl/LUK13.htm
+MT-07-15,7:15-20,Recognizing prophets by fruit,,6:43-44,mixed,Luke’s tree and fruit sayings have a different framing. Compare Matthew 12:33–35.,https://ebible.org/grcsbl/MAT07.htm,,https://ebible.org/grcsbl/LUK06.htm
+MT-07-21,7:21-23,Refused entry despite profession,,6:46;13:25-27,mixed,Compare each exchange individually. Psalm 6:8–9 is relevant to the dismissal.,https://ebible.org/grcsbl/MAT07.htm,,https://ebible.org/grcsbl/LUK06.htm;https://ebible.org/grcsbl/LUK13.htm
+MT-07-24,7:24-27,Building on rock or sand,,6:47-49,unit,,https://ebible.org/grcsbl/MAT07.htm,,https://ebible.org/grcsbl/LUK06.htm
+MT-07-28,7:28-29,Sermon closes with astonishment,1:22,4:32,mixed,Compare the authority reaction and Matthew’s recurring discourse-closing formula.,https://ebible.org/grcsbl/MAT07.htm,https://ebible.org/grcsbl/MRK01.htm,https://ebible.org/grcsbl/LUK04.htm
+MT-08-01,8:1-4,Cleansing and presenting a healed man,1:40-45,5:12-16,unit,,https://ebible.org/grcsbl/MAT08.htm,https://ebible.org/grcsbl/MRK01.htm,https://ebible.org/grcsbl/LUK05.htm
+MT-08-05,8:5-10,Centurion seeks help,,7:1-9,unit,Matthew directly stages the exchange. Luke introduces intermediaries.,https://ebible.org/grcsbl/MAT08.htm,,https://ebible.org/grcsbl/LUK07.htm
+MT-08-11,8:11-12,Guests from east and west,,13:28-29,unit,Luke places the banquet saying elsewhere.,https://ebible.org/grcsbl/MAT08.htm,,https://ebible.org/grcsbl/LUK13.htm
+MT-08-13,8:13,Healing at a distance,,7:10,unit,,https://ebible.org/grcsbl/MAT08.htm,,https://ebible.org/grcsbl/LUK07.htm
+MT-08-14,8:14-15,Peter’s mother-in-law,1:29-31,4:38-39,unit,,https://ebible.org/grcsbl/MAT08.htm,https://ebible.org/grcsbl/MRK01.htm,https://ebible.org/grcsbl/LUK04.htm
+MT-08-16,8:16,Many brought for healing,1:32-34,4:40-41,unit,,https://ebible.org/grcsbl/MAT08.htm,https://ebible.org/grcsbl/MRK01.htm,https://ebible.org/grcsbl/LUK04.htm
+MT-08-17,8:17,Isaiah interprets the healings,,,frame,Cites Isaiah 53:4.,https://ebible.org/grcsbl/MAT08.htm,,
+MT-08-18,8:18-22,The two prospective followers,,9:57-62,unit,Luke adds a third exchange. The crossing command in v. 18 supplies Matthew’s setting.,https://ebible.org/grcsbl/MAT08.htm,,https://ebible.org/grcsbl/LUK09.htm
+MT-08-23,8:23-27,Storm at sea,4:35-41,8:22-25,unit,,https://ebible.org/grcsbl/MAT08.htm,https://ebible.org/grcsbl/MRK04.htm,https://ebible.org/grcsbl/LUK08.htm
+MT-08-28,8:28-34,Demons enter swine,5:1-20,8:26-39,unit,Matthew introduces two afflicted men. Place-name spellings vary among manuscripts.,https://ebible.org/grcsbl/MAT08.htm,https://ebible.org/grcsbl/MRK05.htm,https://ebible.org/grcsbl/LUK08.htm
+MT-09-01,9:1-8,Forgiveness and healing of a paralytic,2:1-12,5:17-26,unit,Matthew abbreviates the setting.,https://ebible.org/grcsbl/MAT09.htm,https://ebible.org/grcsbl/MRK02.htm,https://ebible.org/grcsbl/LUK05.htm
+MT-09-09,9:9-13,Tax collector and table companions,2:13-17,5:27-32,unit,Matthew names the collector Matthew where Mark and Luke call him Levi. Matthew adds Hosea 6:6.,https://ebible.org/grcsbl/MAT09.htm,https://ebible.org/grcsbl/MRK02.htm,https://ebible.org/grcsbl/LUK05.htm
+MT-09-14,9:14-17,"Fasting, cloth, and wineskins",2:18-22,5:33-39,unit,,https://ebible.org/grcsbl/MAT09.htm,https://ebible.org/grcsbl/MRK02.htm,https://ebible.org/grcsbl/LUK05.htm
+MT-09-18,9:18-26,The daughter and the woman with a flow of blood,5:21-43,8:40-56,unit,Matthew compresses the two interwoven stories. Compare the daughter’s condition when help is first requested.,https://ebible.org/grcsbl/MAT09.htm,https://ebible.org/grcsbl/MRK05.htm,https://ebible.org/grcsbl/LUK08.htm
+MT-09-27,9:27-31,Two blind men indoors,10:46-52,18:35-43,analogue,Compare the more direct Jericho parallel at Matthew 20:29–34. The geographical setting and development here differ.,https://ebible.org/grcsbl/MAT09.htm,https://ebible.org/grcsbl/MRK10.htm,https://ebible.org/grcsbl/LUK18.htm
+MT-09-32,9:32-34,A mute person speaks after an exorcism,3:22,11:14-15,mixed,"The accusation recurs at Matthew 12:24. Mark provides the accusation, Luke the exorcism and accusation.",https://ebible.org/grcsbl/MAT09.htm,https://ebible.org/grcsbl/MRK03.htm,https://ebible.org/grcsbl/LUK11.htm
+MT-09-35,9:35,Circuits of teaching and healing,6:6,8:1,analogue,Matthew repeats 4:23 with adjustments.,https://ebible.org/grcsbl/MAT09.htm,https://ebible.org/grcsbl/MRK06.htm,https://ebible.org/grcsbl/LUK08.htm
+MT-09-36,9:36,Compassion for shepherdless crowds,6:34,,unit,,https://ebible.org/grcsbl/MAT09.htm,https://ebible.org/grcsbl/MRK06.htm,
+MT-09-37,9:37-38,Harvest and lack of workers,,10:2,unit,,https://ebible.org/grcsbl/MAT09.htm,,https://ebible.org/grcsbl/LUK10.htm
+MT-10-01,10:1-4,Authority and names of the Twelve,3:13-19;6:7,6:12-16;9:1,mixed,Name lists and the actual commissioning occur in separate contexts in Mark and Luke.,https://ebible.org/grcsbl/MAT10.htm,https://ebible.org/grcsbl/MRK03.htm;https://ebible.org/grcsbl/MRK06.htm,https://ebible.org/grcsbl/LUK06.htm;https://ebible.org/grcsbl/LUK09.htm
+MT-10-05,10:5-6,Mission restricted to Israel,,,distinctive,Compare the Canaanite woman at Matthew 15:24 and the commission at 28:19.,https://ebible.org/grcsbl/MAT10.htm,,
+MT-10-07,10:7-15,Mission instructions,6:7-11,9:1-5;10:4-12,mixed,Compare the permitted equipment carefully. Luke’s second mission preserves additional parallels.,https://ebible.org/grcsbl/MAT10.htm,https://ebible.org/grcsbl/MRK06.htm,https://ebible.org/grcsbl/LUK09.htm;https://ebible.org/grcsbl/LUK10.htm
+MT-10-16,10:16,Sheep among wolves,,10:3,mixed,The serpents and doves are distinctive here.,https://ebible.org/grcsbl/MAT10.htm,,https://ebible.org/grcsbl/LUK10.htm
+MT-10-17,10:17-22,Testimony under persecution,13:9-13,12:11-12;21:12-19,unit,Matthew places this in mission teaching. The closest Markan context is eschatological.,https://ebible.org/grcsbl/MAT10.htm,https://ebible.org/grcsbl/MRK13.htm,https://ebible.org/grcsbl/LUK12.htm;https://ebible.org/grcsbl/LUK21.htm
+MT-10-23,10:23,Flight to another city,,,distinctive,,https://ebible.org/grcsbl/MAT10.htm,,
+MT-10-24,10:24-25,Student and teacher,,6:40,mixed,The pupil-teacher maxim has a close Luke comparison. Matthew’s Beelzebul application adds a particular setting.,https://ebible.org/grcsbl/MAT10.htm,,https://ebible.org/grcsbl/LUK06.htm
+MT-10-26,10:26-33,"Disclosure, fear, and public acknowledgment",4:22,12:2-9,mixed,Mark parallels the revelation of what is hidden in v. 26. Follow Luke for the longer sequence.,https://ebible.org/grcsbl/MAT10.htm,https://ebible.org/grcsbl/MRK04.htm,https://ebible.org/grcsbl/LUK12.htm
+MT-10-34,10:34-36,Family division,,12:51-53,unit,Compare Micah 7:6 and the contrast between sword in Matthew and division in Luke.,https://ebible.org/grcsbl/MAT10.htm,,https://ebible.org/grcsbl/LUK12.htm
+MT-10-37,10:37-39,"Family ties, cross, and life",8:34-35,14:25-27;17:33,mixed,Mark parallels the cross and life sayings. Compare Matthew 16:24–25.,https://ebible.org/grcsbl/MAT10.htm,https://ebible.org/grcsbl/MRK08.htm,https://ebible.org/grcsbl/LUK14.htm;https://ebible.org/grcsbl/LUK17.htm
+MT-10-40,10:40-42,Welcoming envoys and offering a drink,9:37;9:41,9:48;10:16,mixed,The cup has a direct Markan parallel. The categories of recipients differ.,https://ebible.org/grcsbl/MAT10.htm,https://ebible.org/grcsbl/MRK09.htm,https://ebible.org/grcsbl/LUK09.htm;https://ebible.org/grcsbl/LUK10.htm
+MT-11-01,11:1,The mission discourse closes,,,frame,,https://ebible.org/grcsbl/MAT11.htm,,
+MT-11-02,11:2-6,John’s messengers and Yeshua’s works,,7:18-23,unit,,https://ebible.org/grcsbl/MAT11.htm,,https://ebible.org/grcsbl/LUK07.htm
+MT-11-07,11:7-11,John as prophet and messenger,,7:24-28,unit,"Compare Mark 1:2 for the messenger citation itself, used there in a prologue.",https://ebible.org/grcsbl/MAT11.htm,,https://ebible.org/grcsbl/LUK07.htm
+MT-11-12,11:12-15,"Kingdom, prophets and Elijah",,16:16,mixed,"Luke parallels the law, prophets and John. Matthew’s application to Elijah has other echoes at 17:10–13.",https://ebible.org/grcsbl/MAT11.htm,,https://ebible.org/grcsbl/LUK16.htm
+MT-11-16,11:16-19,Children in the marketplace,,7:31-35,unit,,https://ebible.org/grcsbl/MAT11.htm,,https://ebible.org/grcsbl/LUK07.htm
+MT-11-20,11:20-24,Judgment on Galilean towns,,10:12-15,unit,,https://ebible.org/grcsbl/MAT11.htm,,https://ebible.org/grcsbl/LUK10.htm
+MT-11-25,11:25-27,Revelation by Father and Son,,10:21-22,unit,,https://ebible.org/grcsbl/MAT11.htm,,https://ebible.org/grcsbl/LUK10.htm
+MT-11-28,11:28-30,Invitation to rest and a yoke,,,distinctive,Compare Sirach 51:23–27 and Jeremiah 6:16. These are interpretive comparanda.,https://ebible.org/grcsbl/MAT11.htm,,
+MT-12-01,12:1-8,Sabbath grain dispute,2:23-28,6:1-5,unit,Compare the priestly and Hosea arguments at Matthew 12:5–7.,https://ebible.org/grcsbl/MAT12.htm,https://ebible.org/grcsbl/MRK02.htm,https://ebible.org/grcsbl/LUK06.htm
+MT-12-09,12:9-14,Healing a hand on the Sabbath,3:1-6,6:6-11;14:5,mixed,Luke 14:5 offers a separate animal-rescue comparison for Matthew 12:11.,https://ebible.org/grcsbl/MAT12.htm,https://ebible.org/grcsbl/MRK03.htm,https://ebible.org/grcsbl/LUK06.htm;https://ebible.org/grcsbl/LUK14.htm
+MT-12-15,12:15-16,"Withdrawal, healing, and silence",3:7-12,6:17-19,mixed,,https://ebible.org/grcsbl/MAT12.htm,https://ebible.org/grcsbl/MRK03.htm,https://ebible.org/grcsbl/LUK06.htm
+MT-12-17,12:17-21,The servant of Isaiah,,,frame,Matthew cites Isaiah 42:1–4 to interpret the preceding scene.,https://ebible.org/grcsbl/MAT12.htm,,
+MT-12-22,12:22-30,Exorcism and the divided kingdom,3:22-27,11:14-23,mixed,Compare the strong man and power of expulsion. Mark’s unit begins with the accusation.,https://ebible.org/grcsbl/MAT12.htm,https://ebible.org/grcsbl/MRK03.htm,https://ebible.org/grcsbl/LUK11.htm
+MT-12-31,12:31-32,Speech against the Spirit,3:28-30,12:10,unit,,https://ebible.org/grcsbl/MAT12.htm,https://ebible.org/grcsbl/MRK03.htm,https://ebible.org/grcsbl/LUK12.htm
+MT-12-33,12:33-35,"Tree, treasure, and speech",,6:43-45,unit,Compare Matthew 7:16–20.,https://ebible.org/grcsbl/MAT12.htm,,https://ebible.org/grcsbl/LUK06.htm
+MT-12-36,12:36-37,Accountability for idle words,,,distinctive,,https://ebible.org/grcsbl/MAT12.htm,,
+MT-12-38,12:38-42,Demand for a sign and Jonah,8:11-12,11:16;11:29-32,mixed,Mark parallels the demand and refusal. The Son of Man’s three days at Matthew 12:40 have distinctive wording.,https://ebible.org/grcsbl/MAT12.htm,https://ebible.org/grcsbl/MRK08.htm,https://ebible.org/grcsbl/LUK11.htm
+MT-12-43,12:43-45,An expelled spirit returns,,11:24-26,unit,,https://ebible.org/grcsbl/MAT12.htm,,https://ebible.org/grcsbl/LUK11.htm
+MT-12-46,12:46-50,Who are the relatives of Yeshua?,3:31-35,8:19-21,unit,Matthew 12:47 is a textual decision within the scene.,https://ebible.org/grcsbl/MAT12.htm,https://ebible.org/grcsbl/MRK03.htm,https://ebible.org/grcsbl/LUK08.htm
+MT-13-01,13:1-9,Seed scattered on four soils,4:1-9,8:4-8,unit,,https://ebible.org/grcsbl/MAT13.htm,https://ebible.org/grcsbl/MRK04.htm,https://ebible.org/grcsbl/LUK08.htm
+MT-13-10,13:10-13,Why speak in parables?,4:10-12;4:25,8:9-10;8:18,mixed,The maxim about having more is separate from the explanation in Mark and Luke.,https://ebible.org/grcsbl/MAT13.htm,https://ebible.org/grcsbl/MRK04.htm,https://ebible.org/grcsbl/LUK08.htm
+MT-13-14,13:14-15,Isaiah’s speech about hearing,4:12,8:10,mixed,Compare Isaiah 6:9–10. Matthew introduces a fuller explicit quotation.,https://ebible.org/grcsbl/MAT13.htm,https://ebible.org/grcsbl/MRK04.htm,https://ebible.org/grcsbl/LUK08.htm
+MT-13-16,13:16-17,Blessed eyes and ears,,10:23-24,unit,,https://ebible.org/grcsbl/MAT13.htm,,https://ebible.org/grcsbl/LUK10.htm
+MT-13-18,13:18-23,Explanation of the four soils,4:13-20,8:11-15,unit,,https://ebible.org/grcsbl/MAT13.htm,https://ebible.org/grcsbl/MRK04.htm,https://ebible.org/grcsbl/LUK08.htm
+MT-13-24,13:24-30,Weeds among the wheat,,,distinctive,Mark 4:26–29 is another seed parable with a different plot.,https://ebible.org/grcsbl/MAT13.htm,,
+MT-13-31,13:31-32,Mustard seed,4:30-32,13:18-19,unit,,https://ebible.org/grcsbl/MAT13.htm,https://ebible.org/grcsbl/MRK04.htm,https://ebible.org/grcsbl/LUK13.htm
+MT-13-33,13:33,Leaven mixed into flour,,13:20-21,unit,,https://ebible.org/grcsbl/MAT13.htm,,https://ebible.org/grcsbl/LUK13.htm
+MT-13-34,13:34-35,Why the crowd hears parables,4:33-34,,mixed,Matthew adds Psalm 78:2.,https://ebible.org/grcsbl/MAT13.htm,https://ebible.org/grcsbl/MRK04.htm,
+MT-13-36,13:36-43,Interpretation of weeds and harvest,,,distinctive,,https://ebible.org/grcsbl/MAT13.htm,,
+MT-13-44,13:44-46,Treasure and merchant’s pearl,,,distinctive,,https://ebible.org/grcsbl/MAT13.htm,,
+MT-13-47,13:47-50,Sorting the net’s catch,,,distinctive,,https://ebible.org/grcsbl/MAT13.htm,,
+MT-13-51,13:51-52,Teacher bringing out old and new,,,distinctive,,https://ebible.org/grcsbl/MAT13.htm,,
+MT-13-53,13:53,Parable discourse closes,,,frame,,https://ebible.org/grcsbl/MAT13.htm,,
+MT-13-54,13:54-58,Rejection in the hometown,6:1-6,4:16-30,mixed,Mark is a close narrative parallel. Luke places the episode at the beginning of the public ministry and develops it extensively.,https://ebible.org/grcsbl/MAT13.htm,https://ebible.org/grcsbl/MRK06.htm,https://ebible.org/grcsbl/LUK04.htm
+MT-14-01,14:1-2,Herod hears of Yeshua,6:14-16,9:7-9,unit,,https://ebible.org/grcsbl/MAT14.htm,https://ebible.org/grcsbl/MRK06.htm,https://ebible.org/grcsbl/LUK09.htm
+MT-14-03,14:3-5,John imprisoned,6:17-20,3:19-20,unit,Luke gives a compressed notice in a different position.,https://ebible.org/grcsbl/MAT14.htm,https://ebible.org/grcsbl/MRK06.htm,https://ebible.org/grcsbl/LUK03.htm
+MT-14-06,14:6-12,John’s execution at the feast,6:21-29,9:9,mixed,Luke reports Herod’s statement that he beheaded John. Only Mark supplies the banquet narrative as a synoptic parallel.,https://ebible.org/grcsbl/MAT14.htm,https://ebible.org/grcsbl/MRK06.htm,https://ebible.org/grcsbl/LUK09.htm
+MT-14-13,14:13-21,Feeding five thousand,6:30-44,9:10-17,unit,Also compare John 6:1–15 separately.,https://ebible.org/grcsbl/MAT14.htm,https://ebible.org/grcsbl/MRK06.htm,https://ebible.org/grcsbl/LUK09.htm
+MT-14-22,14:22-27,Yeshua approaches on the water,6:45-50,,unit,Also compare John 6:16–21.,https://ebible.org/grcsbl/MAT14.htm,https://ebible.org/grcsbl/MRK06.htm,
+MT-14-28,14:28-31,Peter attempts to walk on the water,,,distinctive,This episode is embedded in a scene with close Markan wording.,https://ebible.org/grcsbl/MAT14.htm,,
+MT-14-32,14:32-33,Wind ceases and disciples respond,6:51-52,,mixed,Compare the different reactions. The confession in Matthew is distinctive.,https://ebible.org/grcsbl/MAT14.htm,https://ebible.org/grcsbl/MRK06.htm,
+MT-14-34,14:34-36,Healing in Gennesaret,6:53-56,,unit,,https://ebible.org/grcsbl/MAT14.htm,https://ebible.org/grcsbl/MRK06.htm,
+MT-15-01,15:1-11,Tradition and defilement,7:1-16,11:37-41,mixed,Mark gives the close controversy. Luke provides a separate dispute over washing.,https://ebible.org/grcsbl/MAT15.htm,https://ebible.org/grcsbl/MRK07.htm,https://ebible.org/grcsbl/LUK11.htm
+MT-15-12,15:12-14,Uprooted plants and blind guides,,6:39,mixed,Luke parallels the blind guides in v. 14.,https://ebible.org/grcsbl/MAT15.htm,,https://ebible.org/grcsbl/LUK06.htm
+MT-15-15,15:15-20,What defiles a person,7:17-23,,unit,,https://ebible.org/grcsbl/MAT15.htm,https://ebible.org/grcsbl/MRK07.htm,
+MT-15-21,15:21-28,A mother asks for her daughter,7:24-30,,unit,Compare Canaanite in Matthew with Mark’s identification. The lost-sheep statement at v. 24 has no direct Markan parallel.,https://ebible.org/grcsbl/MAT15.htm,https://ebible.org/grcsbl/MRK07.htm,
+MT-15-29,15:29-31,Many healed on a mountain,7:31-37,,analogue,Mark gives a particular healing within a comparable stretch of narrative. Matthew summarizes many healings.,https://ebible.org/grcsbl/MAT15.htm,https://ebible.org/grcsbl/MRK07.htm,
+MT-15-32,15:32-39,Feeding four thousand,8:1-10,,unit,,https://ebible.org/grcsbl/MAT15.htm,https://ebible.org/grcsbl/MRK08.htm,
+MT-16-01,16:1-4,A sign is demanded,8:11-13,11:16;11:29;12:54-56,mixed,The weather saying at 16:2b–3 is textually disputed. Luke’s weather saying belongs to a different scene.,https://ebible.org/grcsbl/MAT16.htm,https://ebible.org/grcsbl/MRK08.htm,https://ebible.org/grcsbl/LUK11.htm;https://ebible.org/grcsbl/LUK12.htm
+MT-16-05,16:5-12,Leaven and forgotten bread,8:14-21,12:1,mixed,Luke parallels the leaven image. Mark parallels the conversation about bread.,https://ebible.org/grcsbl/MAT16.htm,https://ebible.org/grcsbl/MRK08.htm,https://ebible.org/grcsbl/LUK12.htm
+MT-16-13,16:13-16,Peter’s confession,8:27-29,9:18-20,unit,,https://ebible.org/grcsbl/MAT16.htm,https://ebible.org/grcsbl/MRK08.htm,https://ebible.org/grcsbl/LUK09.htm
+MT-16-17,16:17-19,"Peter, rock, assembly, and keys",,,distinctive,Compare Isaiah 22:22 and Matthew 18:18. No close Markan or Lukan continuation supplies these words.,https://ebible.org/grcsbl/MAT16.htm,,
+MT-16-20,16:20,Command to keep silent,8:30,9:21,unit,,https://ebible.org/grcsbl/MAT16.htm,https://ebible.org/grcsbl/MRK08.htm,https://ebible.org/grcsbl/LUK09.htm
+MT-16-21,16:21,First prediction of death and resurrection,8:31,9:22,unit,,https://ebible.org/grcsbl/MAT16.htm,https://ebible.org/grcsbl/MRK08.htm,https://ebible.org/grcsbl/LUK09.htm
+MT-16-22,16:22-23,Peter objects and is rebuked,8:32-33,,unit,,https://ebible.org/grcsbl/MAT16.htm,https://ebible.org/grcsbl/MRK08.htm,
+MT-16-24,16:24-28,"Cross, life, judgment and seeing the kingdom",8:34-9:1,9:23-27,unit,,https://ebible.org/grcsbl/MAT16.htm,https://ebible.org/grcsbl/MRK08.htm;https://ebible.org/grcsbl/MRK09.htm,https://ebible.org/grcsbl/LUK09.htm
+MT-17-01,17:1-9,Mountain vision and descent,9:2-10,9:28-36,unit,,https://ebible.org/grcsbl/MAT17.htm,https://ebible.org/grcsbl/MRK09.htm,https://ebible.org/grcsbl/LUK09.htm
+MT-17-10,17:10-13,Discussion of Elijah,9:11-13,,unit,,https://ebible.org/grcsbl/MAT17.htm,https://ebible.org/grcsbl/MRK09.htm,
+MT-17-14,17:14-18,A father asks for his son,9:14-27,9:37-43,unit,,https://ebible.org/grcsbl/MAT17.htm,https://ebible.org/grcsbl/MRK09.htm,https://ebible.org/grcsbl/LUK09.htm
+MT-17-19,17:19-20,Failure to heal and small faith,9:28-29;11:23,17:5-6,mixed,Mark shares the disciples’ private question. Mark 11 and Luke 17 offer separate comparisons for Matthew’s answer about faith.,https://ebible.org/grcsbl/MAT17.htm,https://ebible.org/grcsbl/MRK09.htm;https://ebible.org/grcsbl/MRK11.htm,https://ebible.org/grcsbl/LUK17.htm
+MT-17-21,17:21,Prayer and fasting,9:29,,variant,Numbered in traditions that include the saying. The wording of Mark 9:29 also varies.,https://ebible.org/grcsbl/MAT17.htm,https://ebible.org/grcsbl/MRK09.htm,
+MT-17-22,17:22-23,Second prediction of death and resurrection,9:30-32,9:43-45,unit,,https://ebible.org/grcsbl/MAT17.htm,https://ebible.org/grcsbl/MRK09.htm,https://ebible.org/grcsbl/LUK09.htm
+MT-17-24,17:24-27,Temple dues and the coin in a fish,,,distinctive,,https://ebible.org/grcsbl/MAT17.htm,,
+MT-18-01,18:1-5,A child and the question of greatness,9:33-37,9:46-48,unit,,https://ebible.org/grcsbl/MAT18.htm,https://ebible.org/grcsbl/MRK09.htm,https://ebible.org/grcsbl/LUK09.htm
+MT-18-06,18:6-7,Stumbling blocks for little ones,9:42,17:1-2,unit,,https://ebible.org/grcsbl/MAT18.htm,https://ebible.org/grcsbl/MRK09.htm,https://ebible.org/grcsbl/LUK17.htm
+MT-18-08,18:8-9,"Removing a hand, foot or eye",9:43-48,,unit,Compare Matthew 5:29–30.,https://ebible.org/grcsbl/MAT18.htm,https://ebible.org/grcsbl/MRK09.htm,
+MT-18-10,18:10,The little ones and their angels,,,distinctive,,https://ebible.org/grcsbl/MAT18.htm,,
+MT-18-11,18:11,Seeking what was lost,,19:10,variant,Numbered in traditions that include the saying. Compare Luke’s conclusion to the Zacchaeus episode.,https://ebible.org/grcsbl/MAT18.htm,,https://ebible.org/grcsbl/LUK19.htm
+MT-18-12,18:12-14,One straying sheep,,15:3-7,unit,Matthew applies the parable to the little ones. Luke sets it in a dispute over receiving sinners.,https://ebible.org/grcsbl/MAT18.htm,,https://ebible.org/grcsbl/LUK15.htm
+MT-18-15,18:15,Reproving a brother,,17:3,unit,Check the variant concerning the words “against you.”,https://ebible.org/grcsbl/MAT18.htm,,https://ebible.org/grcsbl/LUK17.htm
+MT-18-16,18:16-20,"Witnesses, assembly, binding and gathering",,,distinctive,See Deuteronomy 19:15 and Matthew 16:19. Compare prayer sayings more broadly.,https://ebible.org/grcsbl/MAT18.htm,,
+MT-18-21,18:21-22,How often to forgive,,17:3-4,unit,Compare the different numbers. Genesis 4:24 is a further verbal comparison for Matthew.,https://ebible.org/grcsbl/MAT18.htm,,https://ebible.org/grcsbl/LUK17.htm
+MT-18-23,18:23-35,Debts owed to a king and a fellow servant,,,distinctive,,https://ebible.org/grcsbl/MAT18.htm,,
+MT-19-01,19:1-2,Departure from Galilee,10:1,9:51,mixed,Mark provides the closest itinerary. Luke’s turn toward Jerusalem furnishes a broad comparison.,https://ebible.org/grcsbl/MAT19.htm,https://ebible.org/grcsbl/MRK10.htm,https://ebible.org/grcsbl/LUK09.htm
+MT-19-03,19:3-9,"Divorce, creation and Moses",10:2-12,16:18,mixed,"Luke parallels the remarriage saying. Compare Genesis 1:27, 2:24 and Deuteronomy 24:1.",https://ebible.org/grcsbl/MAT19.htm,https://ebible.org/grcsbl/MRK10.htm,https://ebible.org/grcsbl/LUK16.htm
+MT-19-10,19:10-12,Disciples and the saying on eunuchs,,,distinctive,,https://ebible.org/grcsbl/MAT19.htm,,
+MT-19-13,19:13-15,Children brought to Yeshua,10:13-16,18:15-17,unit,,https://ebible.org/grcsbl/MAT19.htm,https://ebible.org/grcsbl/MRK10.htm,https://ebible.org/grcsbl/LUK18.htm
+MT-19-16,19:16-22,The wealthy questioner and the commandments,10:17-22,18:18-23,unit,"Compare who or what is called good, the list of commands, and Matthew’s reference to a young man. Consult the Greek variants.",https://ebible.org/grcsbl/MAT19.htm,https://ebible.org/grcsbl/MRK10.htm,https://ebible.org/grcsbl/LUK18.htm
+MT-19-23,19:23-26,"Camel, needle and salvation",10:23-27,18:24-27,unit,Compare the repeated kingdom sayings in Matthew and the wording in each Greek account.,https://ebible.org/grcsbl/MAT19.htm,https://ebible.org/grcsbl/MRK10.htm,https://ebible.org/grcsbl/LUK18.htm
+MT-19-27,19:27-30,Abandoning possessions and the promise to followers,10:28-31,18:28-30;22:28-30;13:30,mixed,The thrones in v. 28 have a separate Lukan comparison. The first/last saying recurs at Matthew 20:16.,https://ebible.org/grcsbl/MAT19.htm,https://ebible.org/grcsbl/MRK10.htm,https://ebible.org/grcsbl/LUK18.htm;https://ebible.org/grcsbl/LUK22.htm;https://ebible.org/grcsbl/LUK13.htm
+MT-20-01,20:1-15,Laborers hired at different hours,,,distinctive,,https://ebible.org/grcsbl/MAT20.htm,,
+MT-20-16,20:16,First and last,10:31,13:30,unit,Compare Matthew 19:30 as a frame around the vineyard parable.,https://ebible.org/grcsbl/MAT20.htm,https://ebible.org/grcsbl/MRK10.htm,https://ebible.org/grcsbl/LUK13.htm
+MT-20-17,20:17-19,Third prediction on the road,10:32-34,18:31-34,unit,,https://ebible.org/grcsbl/MAT20.htm,https://ebible.org/grcsbl/MRK10.htm,https://ebible.org/grcsbl/LUK18.htm
+MT-20-20,20:20-23,Seats requested for Zebedee’s sons,10:35-40,,unit,Matthew introduces their mother as petitioner.,https://ebible.org/grcsbl/MAT20.htm,https://ebible.org/grcsbl/MRK10.htm,
+MT-20-24,20:24-28,Authority and service,10:41-45,22:24-27,mixed,Luke gives related teaching at the meal. The ransom saying is shared with Mark.,https://ebible.org/grcsbl/MAT20.htm,https://ebible.org/grcsbl/MRK10.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-20-29,20:29-34,Blind men near Jericho,10:46-52,18:35-43,unit,Mark names Bartimaeus. Mind the number of petitioners and direction of travel.,https://ebible.org/grcsbl/MAT20.htm,https://ebible.org/grcsbl/MRK10.htm,https://ebible.org/grcsbl/LUK18.htm
+MT-21-01,21:1-9,Entry into Jerusalem,11:1-10,19:28-40,unit,"Compare Isaiah 62:11, Zechariah 9:9 and Psalm 118:25–26. Matthew’s two animals matter for interpretation.",https://ebible.org/grcsbl/MAT21.htm,https://ebible.org/grcsbl/MRK11.htm,https://ebible.org/grcsbl/LUK19.htm
+MT-21-10,21:10-11,Jerusalem asks who has arrived,,,distinctive,,https://ebible.org/grcsbl/MAT21.htm,,
+MT-21-12,21:12-13,Merchants expelled from the temple,11:15-17,19:45-46,unit,Compare Isaiah 56:7 and Jeremiah 7:11. John 2:13–22 places a related scene earlier.,https://ebible.org/grcsbl/MAT21.htm,https://ebible.org/grcsbl/MRK11.htm,https://ebible.org/grcsbl/LUK19.htm
+MT-21-14,21:14-16,Children acclaim Yeshua in the temple,,,distinctive,Luke 19:39–40 records objections to praise at entry. Matthew’s temple scene cites Psalm 8:2.,https://ebible.org/grcsbl/MAT21.htm,,
+MT-21-17,21:17,Overnight at Bethany,11:11,,unit,,https://ebible.org/grcsbl/MAT21.htm,https://ebible.org/grcsbl/MRK11.htm,
+MT-21-18,21:18-22,"Fig tree, prayer and faith",11:12-14;11:20-24,17:6,mixed,Mark splits the tree episode around the temple action. Luke’s saying about faith is a separate analogy.,https://ebible.org/grcsbl/MAT21.htm,https://ebible.org/grcsbl/MRK11.htm,https://ebible.org/grcsbl/LUK17.htm
+MT-21-23,21:23-27,Authority and John’s baptism,11:27-33,20:1-8,unit,,https://ebible.org/grcsbl/MAT21.htm,https://ebible.org/grcsbl/MRK11.htm,https://ebible.org/grcsbl/LUK20.htm
+MT-21-28,21:28-32,Two sons answer their father,,,distinctive,The order of the sons and the response in v. 31 vary among Greek witnesses.,https://ebible.org/grcsbl/MAT21.htm,,
+MT-21-33,21:33-41,Tenants kill the heir,12:1-9,20:9-16,unit,Compare the vineyard imagery of Isaiah 5:1–7.,https://ebible.org/grcsbl/MAT21.htm,https://ebible.org/grcsbl/MRK12.htm,https://ebible.org/grcsbl/LUK20.htm
+MT-21-42,21:42-46,"Stone, kingdom and the leaders’ reaction",12:10-12,20:17-19,mixed,The stone quotation draws on Psalm 118:22–23. Matthew 21:43 is distinctive. Check the disputed presence of v. 44 against Luke 20:18.,https://ebible.org/grcsbl/MAT21.htm,https://ebible.org/grcsbl/MRK12.htm,https://ebible.org/grcsbl/LUK20.htm
+MT-22-01,22:1-10,Invitations to a royal banquet,,14:15-24,analogue,"The invitations and new guests are shared. Wedding, violence, and burning of the city distinguish Matthew’s plot.",https://ebible.org/grcsbl/MAT22.htm,,https://ebible.org/grcsbl/LUK14.htm
+MT-22-11,22:11-14,The guest without a wedding garment,,,distinctive,This ending has no counterpart in Luke’s banquet.,https://ebible.org/grcsbl/MAT22.htm,,
+MT-22-15,22:15-22,Tribute and Caesar’s coin,12:13-17,20:20-26,unit,,https://ebible.org/grcsbl/MAT22.htm,https://ebible.org/grcsbl/MRK12.htm,https://ebible.org/grcsbl/LUK20.htm
+MT-22-23,22:23-33,The seven brothers and the resurrection,12:18-27,20:27-40,unit,Compare Deuteronomy 25:5–6 and Exodus 3:6.,https://ebible.org/grcsbl/MAT22.htm,https://ebible.org/grcsbl/MRK12.htm,https://ebible.org/grcsbl/LUK20.htm
+MT-22-34,22:34-40,The two great commands,12:28-34,10:25-28,mixed,Luke changes speaker and setting. Compare Deuteronomy 6:5 and Leviticus 19:18.,https://ebible.org/grcsbl/MAT22.htm,https://ebible.org/grcsbl/MRK12.htm,https://ebible.org/grcsbl/LUK10.htm
+MT-22-41,22:41-46,David speaks of his lord,12:35-37,20:41-44,unit,Each account appeals to Psalm 110:1.,https://ebible.org/grcsbl/MAT22.htm,https://ebible.org/grcsbl/MRK12.htm,https://ebible.org/grcsbl/LUK20.htm
+MT-23-01,23:1-3,Seat of Moses,,,distinctive,,https://ebible.org/grcsbl/MAT23.htm,,
+MT-23-04,23:4,Burdens too heavy to bear,,11:46,unit,,https://ebible.org/grcsbl/MAT23.htm,,https://ebible.org/grcsbl/LUK11.htm
+MT-23-05,23:5-7,"Dress, places of honor and greetings",12:38-39,11:43;20:45-46,mixed,Compare the narrower personal details in Matthew.,https://ebible.org/grcsbl/MAT23.htm,https://ebible.org/grcsbl/MRK12.htm,https://ebible.org/grcsbl/LUK11.htm;https://ebible.org/grcsbl/LUK20.htm
+MT-23-08,23:8-11,"Teachers, father and leaders",10:43-44,22:26,mixed,The restrictions on titles are distinctive. Mark and Luke parallel the service maxim in v. 11.,https://ebible.org/grcsbl/MAT23.htm,https://ebible.org/grcsbl/MRK10.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-23-12,23:12,Exaltation and humiliation,,14:11;18:14,unit,,https://ebible.org/grcsbl/MAT23.htm,,https://ebible.org/grcsbl/LUK14.htm;https://ebible.org/grcsbl/LUK18.htm
+MT-23-13,23:13,Shutting the kingdom,,11:52,unit,Luke’s form speaks of the key of knowledge.,https://ebible.org/grcsbl/MAT23.htm,,https://ebible.org/grcsbl/LUK11.htm
+MT-23-14,23:14,Widows’ houses and long prayers,12:40,20:47,variant,Numbered in traditions that include these words. Position varies among witnesses.,https://ebible.org/grcsbl/MAT23.htm,https://ebible.org/grcsbl/MRK12.htm,https://ebible.org/grcsbl/LUK20.htm
+MT-23-15,23:15,Making a proselyte,,,distinctive,,https://ebible.org/grcsbl/MAT23.htm,,
+MT-23-16,23:16-22,"Oaths, sanctuary, and offerings",,,distinctive,,https://ebible.org/grcsbl/MAT23.htm,,
+MT-23-23,23:23-24,Tithes and weightier matters,,11:42,mixed,The gnat and camel at v. 24 are distinctive.,https://ebible.org/grcsbl/MAT23.htm,,https://ebible.org/grcsbl/LUK11.htm
+MT-23-25,23:25-26,Cleansing the cup inside and out,,11:39-41,unit,,https://ebible.org/grcsbl/MAT23.htm,,https://ebible.org/grcsbl/LUK11.htm
+MT-23-27,23:27-28,Tombs and concealed corruption,,11:44,analogue,Matthew uses visible whitewashed tombs. Luke’s tombs are unmarked and walked over.,https://ebible.org/grcsbl/MAT23.htm,,https://ebible.org/grcsbl/LUK11.htm
+MT-23-29,23:29-36,Tombs of prophets and the blood of the righteous,,11:47-51,unit,Compare the speaker of the sending oracle and the identification of Zechariah.,https://ebible.org/grcsbl/MAT23.htm,,https://ebible.org/grcsbl/LUK11.htm
+MT-23-37,23:37-39,Lament over Jerusalem,,13:34-35,unit,Luke places the lament before the arrival. Compare Psalm 118:26.,https://ebible.org/grcsbl/MAT23.htm,,https://ebible.org/grcsbl/LUK13.htm
+MT-24-01,24:1-2,Temple stones overthrown,13:1-2,21:5-6,unit,,https://ebible.org/grcsbl/MAT24.htm,https://ebible.org/grcsbl/MRK13.htm,https://ebible.org/grcsbl/LUK21.htm
+MT-24-03,24:3-8,Question and beginning of birth pangs,13:3-8,21:7-11,unit,,https://ebible.org/grcsbl/MAT24.htm,https://ebible.org/grcsbl/MRK13.htm,https://ebible.org/grcsbl/LUK21.htm
+MT-24-09,24:9-14,"Persecution, endurance, and proclamation",13:9-13,21:12-19,mixed,"Compare Matthew 10:17–22. Specifics of defection, lawlessness and worldwide proclamation vary.",https://ebible.org/grcsbl/MAT24.htm,https://ebible.org/grcsbl/MRK13.htm,https://ebible.org/grcsbl/LUK21.htm
+MT-24-15,24:15-22,Flight from Judea and tribulation,13:14-20,21:20-24,mixed,Luke speaks of armies around Jerusalem. Compare Daniel for the desolating sacrilege.,https://ebible.org/grcsbl/MAT24.htm,https://ebible.org/grcsbl/MRK13.htm,https://ebible.org/grcsbl/LUK21.htm
+MT-24-23,24:23-25,False messiahs and prophets,13:21-23,17:23,mixed,,https://ebible.org/grcsbl/MAT24.htm,https://ebible.org/grcsbl/MRK13.htm,https://ebible.org/grcsbl/LUK17.htm
+MT-24-26,24:26-28,Lightning and gathering birds,,17:23-24;17:37,unit,,https://ebible.org/grcsbl/MAT24.htm,,https://ebible.org/grcsbl/LUK17.htm
+MT-24-29,24:29-31,Cosmic signs and coming of the Son of Man,13:24-27,21:25-28,unit,Compare Daniel 7:13–14 and the prophetic imagery of the heavenly bodies.,https://ebible.org/grcsbl/MAT24.htm,https://ebible.org/grcsbl/MRK13.htm,https://ebible.org/grcsbl/LUK21.htm
+MT-24-32,24:32-35,Fig tree and enduring words,13:28-31,21:29-33,unit,,https://ebible.org/grcsbl/MAT24.htm,https://ebible.org/grcsbl/MRK13.htm,https://ebible.org/grcsbl/LUK21.htm
+MT-24-36,24:36,Day and hour unknown,13:32,,unit,For the words about the Son inspect the local apparatus.,https://ebible.org/grcsbl/MAT24.htm,https://ebible.org/grcsbl/MRK13.htm,
+MT-24-37,24:37-41,Noah and sudden separation,,17:26-27;17:34-35,unit,Compare Luke’s textual variants at 17:36.,https://ebible.org/grcsbl/MAT24.htm,,https://ebible.org/grcsbl/LUK17.htm
+MT-24-42,24:42-44,The thief and watchfulness,13:35-37,12:39-40,mixed,Mark has the exhortation to stay awake. The thief comparison is close in Luke.,https://ebible.org/grcsbl/MAT24.htm,https://ebible.org/grcsbl/MRK13.htm,https://ebible.org/grcsbl/LUK12.htm
+MT-24-45,24:45-51,Servant left over the household,,12:42-46,unit,,https://ebible.org/grcsbl/MAT24.htm,,https://ebible.org/grcsbl/LUK12.htm
+MT-25-01,25:1-12,Ten attendants at a wedding,,13:25-27,analogue,The parable’s story is distinctive. Luke offers a closed-door exchange comparable to vv. 10–12.,https://ebible.org/grcsbl/MAT25.htm,,https://ebible.org/grcsbl/LUK13.htm
+MT-25-13,25:13,Closing injunction to stay awake,13:33-37,,unit,,https://ebible.org/grcsbl/MAT25.htm,https://ebible.org/grcsbl/MRK13.htm,
+MT-25-14,25:14-30,Talents entrusted to servants,13:34,19:11-27,mixed,Mark offers a brief household-departure image. Luke’s related story uses minas and adds a royal claimant and opponents.,https://ebible.org/grcsbl/MAT25.htm,https://ebible.org/grcsbl/MRK13.htm,https://ebible.org/grcsbl/LUK19.htm
+MT-25-31,25:31-46,Judgment of the nations and care for the least,,,distinctive,"Sheep, goats, and the Son of Man evoke scriptural imagery. Compare Ezekiel 34:17 and Daniel 7:13–14.",https://ebible.org/grcsbl/MAT25.htm,,
+MT-26-01,26:1-2,Yeshua closes his sayings and predicts crucifixion,14:1,22:1,mixed,Mark and Luke place the feast near. Matthew frames it as the end of the discourses and an explicit prediction.,https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-26-03,26:3-5,Leaders plan the arrest,14:1-2,22:1-2,unit,,https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-26-06,26:6-13,Anointing at Bethany,14:3-9,7:36-50,mixed,"Mark is close. Luke’s anointing has a different position, characterization, action and point. Compare John 12:1–8 separately.",https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,https://ebible.org/grcsbl/LUK07.htm
+MT-26-14,26:14-16,Judas arranges the betrayal,14:10-11,22:3-6,unit,Matthew specifies thirty pieces of silver. Compare Zechariah 11:12–13.,https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-26-17,26:17-20,Passover arrangements and meal,14:12-17,22:7-14,unit,,https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-26-21,26:21-24,The betrayer at table,14:18-21,22:21-23,unit,,https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-26-25,26:25,Judas asks if he is the one,,,distinctive,Matthew adds a direct exchange.,https://ebible.org/grcsbl/MAT26.htm,,
+MT-26-26,26:26-29,"Bread, cup, and future drinking",14:22-25,22:15-20,unit,Compare the earlier written parallel in 1 Corinthians 11:23–26. Check Luke’s own textual variants as well.,https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-26-30,26:30-32,Departure and prediction of scattering,14:26-28,,unit,Compare Zechariah 13:7.,https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,
+MT-26-33,26:33-35,Peter promises loyalty,14:29-31,22:31-34,unit,,https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-26-36,26:36-46,Prayer and sleeping disciples at the mount,14:32-42,22:39-46,unit,Luke condenses the scene. Luke 22:43–44 has its own textual problem.,https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-26-47,26:47-51,Judas signals and the sword is used,14:43-47,22:47-50,unit,,https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-26-52,26:52-54,Rebuke of the sword and legions of angels,,,distinctive,Luke 22:51 has a different response to the injury.,https://ebible.org/grcsbl/MAT26.htm,,
+MT-26-55,26:55-56,Arrest and abandonment,14:48-50,22:52-53,unit,,https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-26-57,26:57-68,"High priest, council, testimony and abuse",14:53-65,22:54;22:63-71,mixed,"Luke distributes arrest, mistreatment and morning inquiry differently. Compare Psalm 110:1 and Daniel 7:13 in the Son of Man statement.",https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-26-69,26:69-75,Peter’s denials,14:66-72,22:54-62,unit,,https://ebible.org/grcsbl/MAT26.htm,https://ebible.org/grcsbl/MRK14.htm,https://ebible.org/grcsbl/LUK22.htm
+MT-27-01,27:1-2,Morning decision and transfer to Pilate,15:1,23:1,unit,,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-03,27:3-10,Judas returns the money and dies,,,distinctive,"Compare Acts 1:16–20 separately for Judas and the field. Matthew names Jeremiah. Compare Zechariah 11:12–13, Jeremiah 19 and 32.",https://ebible.org/grcsbl/MAT27.htm,,
+MT-27-11,27:11-14,Yeshua answers Pilate,15:2-5,23:2-5,unit,,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-15,27:15-18,Pilate offers a prisoner,15:6-10,23:18-19,mixed,Consult the variant in Matthew 27:16–17 over the name of Barabbas. Luke 23:17 also varies.,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-19,27:19,Pilate’s wife sends word of a dream,,,distinctive,,https://ebible.org/grcsbl/MAT27.htm,,
+MT-27-20,27:20-23,Crowd chooses Barabbas,15:11-14,23:18-23,unit,,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-24,27:24-25,Handwashing and the crowd’s reply,,,distinctive,Attribute the words to Matthew’s narrated crowd in this scene.,https://ebible.org/grcsbl/MAT27.htm,,
+MT-27-26,27:26,Barabbas released and Yeshua handed over,15:15,23:24-25,unit,,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-27,27:27-31,Soldiers mock the prisoner,15:16-20,23:11,mixed,Mark provides the close sequence. Luke locates a related mockery before Herod.,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-32,27:32,Simon carries the cross,15:21,23:26,unit,,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-33,27:33-38,"Golgotha, wine, inscription and two others",15:22-27,23:32-34;23:38,mixed,Compare Psalm 22:18 and the textual question at Luke 23:34.,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-39,27:39-44,Taunts from passersby and fellow prisoners,15:29-32,23:35-43,mixed,The two fellow prisoners play different roles in Luke. Compare Psalm 22:7–8.,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-45,27:45,Darkness,15:33,23:44-45,unit,,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-46,27:46-49,Semitic cry and Elijah misunderstanding,15:34-36,,unit,"Compare Psalm 22:1 (Hebrew 22:2, Greek 21:2). Mark and Matthew transliterate the opening differently in their critical texts. Luke 23:46 uses a different final prayer.",https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,
+MT-27-50,27:50-51,Death and torn curtain,15:37-38,23:45-46,mixed,Matthew adds the shaking earth and splitting rocks at the end of v. 51.,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-52,27:52-53,Tombs opened and raised holy ones,,,distinctive,,https://ebible.org/grcsbl/MAT27.htm,,
+MT-27-54,27:54,The centurion’s response,15:39,23:47,unit,Matthew gives the response to the centurion and those with him. Luke reports a different confession.,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-55,27:55-56,Women watch from a distance,15:40-41,23:49,unit,,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-57,27:57-61,Joseph buries Yeshua as women observe,15:42-47,23:50-56,unit,,https://ebible.org/grcsbl/MAT27.htm,https://ebible.org/grcsbl/MRK15.htm,https://ebible.org/grcsbl/LUK23.htm
+MT-27-62,27:62-66,Request for a guard at the tomb,,,distinctive,The plot resumes at 28:11–15.,https://ebible.org/grcsbl/MAT27.htm,,
+MT-28-01,28:1-8,Women at the tomb,16:1-8,24:1-12,unit,"Compare the number of figures, the stone, the earthquake and the women’s response separately.",https://ebible.org/grcsbl/MAT28.htm,https://ebible.org/grcsbl/MRK16.htm,https://ebible.org/grcsbl/LUK24.htm
+MT-28-09,28:9-10,The women meet the risen Yeshua,,,distinctive,"John 20:11–18 gives an appearance to Mary. Mark 16:9–11, in the longer ending, also mentions her. Neither reproduces this scene.",https://ebible.org/grcsbl/MAT28.htm,,
+MT-28-11,28:11-15,The guard reports and receives money,,,distinctive,,https://ebible.org/grcsbl/MAT28.htm,,
+MT-28-16,28:16-20,Galilean mountain and commission,,24:44-49,analogue,"Luke gives a commissioning scene in a Jerusalem setting with different words. Matthew’s teaching, baptismal formula and closing promise belong to his particular ending. Compare Mark’s longer ending separately.",https://ebible.org/grcsbl/MAT28.htm,,https://ebible.org/grcsbl/LUK24.htm

@@ -1,0 +1,55 @@
+id,tradition,start_ch,start_v,end_ch,end_v,status,notes,source_url
+syr-C,Old Syriac,1,1,8,22,codicological span,Curetonian leaves. Internal readings require collation.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-C,Old Syriac,10,32,23,24,codicological span,Curetonian leaves. Internal readings require collation.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-C,Old Syriac,23,25,23,25,partial endpoint,Only the first part of the verse survives.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-C-supplement,Peshitta,8,23,10,31,medieval replacement,Add. 14451 ff. 12–15. Later Peshitta supply bound in the Curetonian volume.,https://bl.syriac.uk/ms/124
+syr-S,Old Syriac,1,1,6,9,codicological span,"Internal shorter and variant readings. See Haelewyck nn. 45–46, including 5:25,30,47 and 6:5.",https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,6,10,6,10,partial endpoint,Only 6:10a survives before the gap.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,8,3,8,3,partial endpoint,8:3b after the gap.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,8,4,12,3,codicological span,Internal readings require collation. See Haelewyck on 9:34.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,12,4,12,6,partly illegible,Part of 12:4b–6a illegible in published survey.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,12,7,12,24,codicological span,Compare Taylor's imaging improvements and the other Old Syriac copies.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,12,25,12,30,partly illegible,12:25b–30a partly illegible in published survey.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,12,31,16,14,codicological span,Internal readings require collation.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,16,15,16,15,partial endpoint,16:15a before the gap.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,17,11,17,11,partial endpoint,17:11b after the gap.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,17,12,20,24,codicological span,Internal readings require collation.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,21,20,21,20,partial endpoint,21:20b after the gap.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,21,21,25,14,codicological span,Internal readings require collation. Haelewyck lists 23:14 as absent in S.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,25,15,25,17,partly illegible,25:15b–17a partly illegible in published survey.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,25,18,25,19,codicological span,Internal readings require collation.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,25,20,25,31,partly illegible,Partly illegible stretches at 25:20b–25a and 25:26b–31. Earlier portion of 25:26 had been read.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,25,32,25,32,codicological span,Internal readings require collation.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,25,33,25,37,partly illegible,25:33b–37 partly illegible in published survey.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,25,38,28,6,codicological span,Internal readings require collation.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-S,Old Syriac,28,7,28,7,partial endpoint,28:7a only. No surviving ending of Matthew in S.,https://doi.org/10.14428/babelao.vol8.2019.19703
+syr-F,Old Syriac,15,4,15,4,partial endpoint,First surviving passage opens at 15:4b.,https://ora.ox.ac.uk/objects/uuid:a381b5f0-1437-495e-a050-15d4418f9066/files/sw6634633k
+syr-F,Old Syriac,15,5,15,13,codicological span,NF 37 + NF 39 are parts of one original manuscript.,https://ora.ox.ac.uk/objects/uuid:a381b5f0-1437-495e-a050-15d4418f9066/files/sw6634633k
+syr-F,Old Syriac,15,14,15,17,heavily damaged or lost,Taylor n. 108. No blanket attestation for these verses.,https://ora.ox.ac.uk/objects/uuid:a381b5f0-1437-495e-a050-15d4418f9066/files/sw6634633k
+syr-F,Old Syriac,15,18,15,19,codicological span,NF 37 + NF 39.,https://ora.ox.ac.uk/objects/uuid:a381b5f0-1437-495e-a050-15d4418f9066/files/sw6634633k
+syr-F,Old Syriac,15,20,15,24,heavily damaged or lost,Taylor n. 108. No blanket attestation for these verses.,https://ora.ox.ac.uk/objects/uuid:a381b5f0-1437-495e-a050-15d4418f9066/files/sw6634633k
+syr-F,Old Syriac,15,25,16,20,codicological span,NF 37 + NF 39.,https://ora.ox.ac.uk/objects/uuid:a381b5f0-1437-495e-a050-15d4418f9066/files/sw6634633k
+syr-F,Old Syriac,19,28,21,21,codicological span,NF 37 + NF 39.,https://ora.ox.ac.uk/objects/uuid:a381b5f0-1437-495e-a050-15d4418f9066/files/sw6634633k
+syr-F,Old Syriac,27,35,27,64,codicological span,NF 37 + NF 39.,https://ora.ox.ac.uk/objects/uuid:a381b5f0-1437-495e-a050-15d4418f9066/files/sw6634633k
+syr-Vat-iber4,Old Syriac,11,30,12,26,fragmentary codicological span,"Kessel's edition, original leaf trimmed. Check diplomatic transcription and letters in each column.",https://doi.org/10.1017/S0028688522000182
+syr-P-Rabbula,Peshitta,1,1,28,20,book-level locator,"Matthew ff. 20r–93v. Colophon ff. 292r–v, AD 586. A manuscript lookup address for the book, not an individual reading collation.",https://syri.ac/biblioteca-medicea-laurenziana-plutei-156
+syr-P-BL14470,Peshitta,1,1,28,20,book-level locator,"Matthew begins f. 2v; Mark begins f. 25v. Parchment, 5th/6th century. Inspect individual locations, damage and readings.",https://bl.syriac.uk/ms/153
+syr-P-BL14453,Peshitta,6,25,28,20,codicological span,"The beginning of Matthew is lost. Matthew starts on the first surviving leaf; Mark begins f. 49v. Parchment, 5th/6th century.",https://bl.syriac.uk/ms/126
+Megara-ICG4063,Greek prayer on fired clay,6,11,6,13,partial devotional quotation,Parts of vv. 11–13 survive from a prayer reconstructed as Mt 6:9–13. See Knopf fig. p. 229 and Calhoun I.2.,https://doi.org/10.1017/S0066154622000096
+Amorium-974.412,Greek prayer on pottery,6,11,6,11,parallel shared with Luke,Fragmentary text. Both Matthew and Luke supply the surviving words. Excavation context 974.412; Tsivikis figs. 1–3.,https://doi.org/10.1017/S0066154622000096
+Amorium-974.412,Greek prayer on pottery,6,13,6,13,parallel shared with Luke,Fragmentary text. Both Matthew and Luke supply the surviving words. Excavation context 974.412; Tsivikis figs. 1–3.,https://doi.org/10.1017/S0066154622000096
+Naqlun-53/88,Greek on pottery,7,18,7,20,fragmentary excerpt,O. Naqlun inv. 53/88. Partially surviving piece of one pot. P.Naqlun II 16; INTF Os27 (with second object).,https://bazhum.muzhp.pl/media/texts/the-journal-of-juristic-papyrology/1995-tom-25/the_journal_of_juristic_papyrology-r1995-t25-s41-48.pdf
+Naqlun-64/86,Greek on pottery,7,29,8,4,excerpt,"O. Naqlun inv. 64/86, from another pot. Last line uncertain, no warrant for all of 8:4. P.Naqlun II 17; INTF Os27.",https://bazhum.muzhp.pl/media/texts/the-journal-of-juristic-papyrology/1995-tom-25/the_journal_of_juristic_papyrology-r1995-t25-s41-48.pdf
+Thebes-Met14.1.202,Biblical inscription on pottery,16,18,16,19,excerpt,"INTF Os28 gives Matthew and Hebrews 5:6. Museum confirms ink on pottery, Thebes, 580–640. See guide for both sources.",https://www.metmuseum.org/art/collection/search/474892
+Lefebvre-1,Greek on pottery,27,31,27,32,partial excerpt,Two joining fragments of one excerpt; starts inside v. 31. Exact findspot undocumented. Lefebvre no. 1.,https://www.ifao.egnet.net/bifao/004/01
+P.Oxy.VIII.1077,Greek on parchment,4,23,4,24,devotional quotation,Amulet against illness. P.Oxy. is the publication series; this sheet is parchment.,https://www.coptic-magic.phil.uni-wuerzburg.de/index.php/manuscript/kyp-m418/
+P.Oxy.LX.4010,Greek on papyrus,6,9,6,13,devotional quotation,"Prayer alongside the Lord's Prayer. IV century, possible amulet; inspect editorial restorations.",https://4care-skos.mf.no/4care-artefacts/1545/
+P.Koeln.IV.171,Greek on papyrus,6,12,6,13,devotional quotation,"Fragmentary papyrus sheet, fifth/sixth century. Calhoun I.4; prayer with additions.",https://doi.org/10.1628/ec-2020-0031
+P.Koeln.VIII.336,Greek on papyrus,6,11,6,13,devotional quotation,"Fragmentary papyrus sheet, sixth century. Calhoun I.6.",https://doi.org/10.1628/ec-2020-0031
+IGLSyr.5.2546,Greek on limestone,6,9,6,13,monumental prayer,"Al-Moufaggar near Emesa, Syria. Lintel, sixth/seventh century. Text with personal petitions.",https://doi.org/10.1017/S0066154622000096
+syr-P-Sin-Ar514,Peshitta,20,23,20,31,palimpsest folio,"Peshitta undertext in Sinai Arabic 514, edited by Sebastian P. Brock, Orientalia 61 (1992), 102–105.",https://syri.ac/bibliography/624658413?f%5Btg%5D=P
+P.Duk.inv.811V,Sahidic Coptic on papyrus,1,1,1,1,opening excerpt,Duke dates the four-line verso no earlier than AD 500 and suggests possible use as an amulet.,https://library.duke.edu/papyrus/records/811v.html
+P.Oxy.LXXXVII.5575,Greek sayings parallel on papyrus,6,25,6,25,parallel in a different work,"Fragmentary sayings text with Matthew, Luke and Thomas parallels. Oxford dates this papyrus codex to the second century. Precise verse comparisons follow https://www.gospels.net/sayings-of-jesus-poxy-5575 . Restorations and source relationships require separate argument.",https://doi.org/10.25446/oxford.23610168
+P.Oxy.LXXXVII.5575,Greek sayings parallel on papyrus,6,26,6,26,parallel in a different work,"Fragmentary sayings text with Matthew, Luke and Thomas parallels. Oxford dates this papyrus codex to the second century. Precise verse comparisons follow https://www.gospels.net/sayings-of-jesus-poxy-5575 . Restorations and source relationships require separate argument.",https://doi.org/10.25446/oxford.23610168
+P.Oxy.LXXXVII.5575,Greek sayings parallel on papyrus,6,28,6,30,parallel in a different work,"Fragmentary sayings text with Matthew, Luke and Thomas parallels. Oxford dates this papyrus codex to the second century. Precise verse comparisons follow https://www.gospels.net/sayings-of-jesus-poxy-5575 . Restorations and source relationships require separate argument.",https://doi.org/10.25446/oxford.23610168
+P.Oxy.LXXXVII.5575,Greek sayings parallel on papyrus,6,32,6,33,parallel in a different work,"Fragmentary sayings text with Matthew, Luke and Thomas parallels. Oxford dates this papyrus codex to the second century. Precise verse comparisons follow https://www.gospels.net/sayings-of-jesus-poxy-5575 . Restorations and source relationships require separate argument.",https://doi.org/10.25446/oxford.23610168
